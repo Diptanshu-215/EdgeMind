@@ -26,7 +26,7 @@ When connectivity returns, EdgeMind:
 
 ---
 
-# 🎯 What Judges Can Do in the Room
+# 🎯 How to use
 
 | Demo | What happens |
 |---|---|
